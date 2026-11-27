@@ -1,0 +1,32 @@
+{
+  "currency": "usd",
+  "plans": [
+    {
+      "key": "starter-monthly",
+      "product": "Starter",
+      "description": "For solo founders getting started",
+      "amount": 2900,
+      "interval": "month",
+      "trialDays": 14,
+      "features": ["1 workspace", "1,000 automations / month", "Email support"]
+    },
+    {
+      "key": "pro-monthly",
+      "product": "Pro",
+      "description": "For growing teams",
+      "amount": 9900,
+      "interval": "month",
+      "trialDays": 14,
+      "features": ["5 workspaces", "25,000 automations / month", "Priority support"]
+    },
+    {
+      "key": "pro-yearly",
+      "product": "Pro",
+      "description": "For growing teams, billed yearly (2 months free)",
+      "amount": 99000,
+      "interval": "year",
+      "trialDays": 14,
+      "features": ["5 workspaces", "25,000 automations / month", "Priority support"]
+    }
+  ]
+}
